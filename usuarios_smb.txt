@@ -1,0 +1,6 @@
+# Substitua pelos usuários reais retornados por: enum4linux -U <IP_ALVO>
+# Exemplo de formato esperado (um usuário por linha):
+msfadmin
+service
+user
+nobody
